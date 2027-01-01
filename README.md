@@ -111,7 +111,7 @@ if you are upgrading from version < 1.3.0 please note:
 ## License
 MIT License
 
-Copyright (c) 2026 svallant <svallant@gmx.eu>
+Copyright (c) 2026-2027 svallant <svallant@gmx.eu>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
